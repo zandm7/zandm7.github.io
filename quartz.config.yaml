@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: www.remshi.esq
+  baseUrl: remshi.esq
   ignorePatterns:
     - private
     - templates
